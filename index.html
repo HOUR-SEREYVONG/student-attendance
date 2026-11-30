@@ -41,11 +41,12 @@
           <i data-lucide="layers" class="w-4 h-4"></i> Class:
         </label>
         <select id="classSelect" onchange="onClassChange(this.value)" class="bg-slate-800 text-white text-xs font-bold rounded-lg px-2.5 py-1.5 border border-slate-600 focus:outline-none focus:border-emerald-500 cursor-pointer max-w-[260px] truncate">
-          <option value="class_1">HRU R6-14_Wednesday</option>
-          <option value="class_2">HRU R8-17_Thursday</option>
-          <option value="class_3">RULE B18_IE1A01_7:00-9:30</option>
-          <option value="class_4">RULE B16_IT1A01_9:30-12:00</option>
-          <option value="class_5">RULE B17_IT1B01_2:30-5:00</option>
+          <option value="class_1">HRU R3-15_Monday</option>
+		  <option value="class_2">HRU R6-14_Tuesday</option>
+          <option value="class_3">HRU R8-17_Thursday</option>
+          <option value="class_4">RULE B18_IE1A01_7:00-9:30</option>
+          <option value="class_5">RULE B16_IT1A01_9:30-12:00</option>
+          <option value="class_6">RULE B17_IT1B01_2:30-5:00</option>
         </select>
       </div>
 
@@ -274,11 +275,12 @@
     // 1. CLASS DEFINITIONS & RELAY TOPIC
     // ==========================================
     const CLASS_CONFIG = {
-      'class_1': { name: 'HRU R6-14_Wednesday' },
-      'class_2': { name: 'HRU R8-17_Thursday' },
-      'class_3': { name: 'RULE B18_IE1A01_7:00-9:30' },
-      'class_4': { name: 'RULE B16_IT1A01_9:30-12:00' },
-      'class_5': { name: 'RULE B17_IT1B01_2:30-5:00' }
+      'class_1': { name: 'HRU R3-15_Mondayday' },
+	  'class_2': { name: 'HRU R6-14_Tuesday' },
+      'class_3': { name: 'HRU R8-17_Thursday' },
+      'class_4': { name: 'RULE B18_IE1A01_7:00-9:30' },
+      'class_5': { name: 'RULE B16_IT1A01_9:30-12:00' },
+      'class_6': { name: 'RULE B17_IT1B01_2:30-5:00' }
     };
 
     function getAttendanceTopic(classKey) {
